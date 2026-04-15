@@ -31,3 +31,5 @@ https://www.youtube.com/watch?v=OLxqUuiwO_g
 Tutorials: https://www.python.org/about/gettingstarted/
 
 Data Source: Spotify Extended Streaming History. (How to download: https://www.makeuseof.com/tag/download-privacy-data-spotify/)
+# Tableau
+https://emerald-tableau-vision.lovable.app/
