@@ -6,7 +6,7 @@ This project explores my personal Spotify journey. As someone who uses music for
 
 # 📊 My Proposed Project
 
-My project uses 8+ personal Spotify JSON files to output an interactive dashboard showcasing listening patterns and trends. I used Python and SQL (SQLite3) to execute this idea. Using Python allowed me to utilize pandas for data cleaning (merging files, handling UTC to Paris time conversions) and hvplot for dynamic visualization. I used SQLite3 to run complex queries, such as categorizing sessions by time of day and calculating skip rates based on msPlayed. For the final output, I used the Panel framework to serve a local web app that displays my results, which can be launched via the panel serve command.
+My project uses 8+ personal Spotify JSON files to output an interactive dashboard showcasing listening patterns and trends. I used Python and SQL (SQLite3) to execute this idea. Using Python allowed me to utilize pandas for data cleaning (merging files, handling UTC to New York time conversions) and hvplot for dynamic visualization. I used SQLite3 to run complex queries, such as categorizing sessions by time of day and calculating skip rates based on msPlayed. For the final output, I used the Panel framework to serve a local web app that displays my results, which can be launched via the panel serve command.
 
 # 🛠 Tools Used
 
